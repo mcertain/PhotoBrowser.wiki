@@ -1,4 +1,4 @@
-This repository contains an iOS app that uses the Flickr API.  I wrote this application to share with prospective employers since I cannot share code from my previous employers or from apps that I am currently selling on the app store.  Here are few things to take note of when viewing the application.
+This repository contains an iOS app that uses the Flickr REST API.  I wrote this application to share with prospective employers since I cannot share code from my previous employers or from apps that I am currently selling on the app store.  Here are few things to take note of when viewing the application.
 
 ![](https://mcertain.github.io/web/images/PhotoBrowser/P1.PNG)
 ![](https://mcertain.github.io/web/images/PhotoBrowser/P2.PNG)
